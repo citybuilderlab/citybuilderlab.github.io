@@ -278,17 +278,53 @@
   }
   .principles li:nth-child(2)::before{background:var(--rose);}
   .principles li:nth-child(3)::before{background:var(--vermilion);}
-  .card-foot{
+  /* playbook 01 · 전자책 링크 (버밀리온은 플레이북 01에만) */
+  .playbook-link{
     display:flex;
+    flex-wrap:wrap;
     align-items:center;
-    justify-content:flex-end;
-    gap:6px;
-    margin-top:18px;
-    padding-top:14px;
-    border-top:1px solid var(--mist);
+    justify-content:space-between;
+    gap:10px 16px;
+    margin-top:22px;
+    padding:14px 16px;
+    background:var(--paper);
+    border:1px solid var(--mist);
+    transition:border-color .15s ease;
   }
-  .dot.vermilion{background:var(--vermilion);}
-  .dot.rose{background:var(--rose);}
+  .playbook-link:hover,
+  .playbook-link:focus-visible{border-color:var(--vermilion);}
+  .playbook-link:focus-visible{outline:2px solid var(--vermilion);outline-offset:2px;}
+  .playbook-link .e-kicker{
+    display:block;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:0.16em;
+    color:var(--gray);
+    line-height:1.5;
+  }
+  .playbook-link .e-title{
+    display:block;
+    margin-top:4px;
+    font-size:clamp(13px,3.3vw,14px);
+    font-weight:500;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    color:var(--ink);
+  }
+  .playbook-link .e-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    flex:0 0 auto;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:0.04em;
+    color:var(--vermilion);
+    white-space:nowrap;
+  }
+  .playbook-link .e-cta .arrow{transition:transform .15s ease;}
+  .playbook-link:hover .e-cta .arrow,
+  .playbook-link:focus-visible .e-cta .arrow{transform:translateX(3px);}
 
   /* ---------- contact ---------- */
   .contact{margin:0;padding:0;list-style:none;}
@@ -455,7 +491,13 @@
         <li>사실과 해석의 분리</li>
         <li>판단 기준과 실행 도구 중심</li>
       </ul>
-      <div class="card-foot" aria-hidden="true"><span class="dot vermilion"></span><span class="dot rose"></span></div>
+      <a class="playbook-link" href="https://kmong.com/gig/906233" target="_blank" rel="noopener">
+        <span class="e-text">
+          <span class="e-kicker">E-BOOK · 88P</span>
+          <span class="e-title">매출이 멈춘 작은 브랜드·쇼핑몰 진단 워크북</span>
+        </span>
+        <span class="e-cta">크몽에서 보기<span class="arrow" aria-hidden="true">→</span></span>
+      </a>
     </div>
   </section>
 
@@ -475,6 +517,13 @@
         <span class="v">
           <a href="https://brunch.co.kr/@729965a206934d9" target="_blank" rel="noopener">브런치 《브랜드 뒤의 마케터》</a>
           <span class="note">스토리 크리에이터</span>
+        </span>
+      </li>
+      <li>
+        <span class="k">PLAYBOOK</span>
+        <span class="v">
+          <a href="https://kmong.com/gig/906233" target="_blank" rel="noopener">크몽 · 매출이 멈춘 작은 브랜드·쇼핑몰 진단 워크북</a>
+          <span class="note">E-BOOK 88P · MARKETING PLAYBOOK NO. 01</span>
         </span>
       </li>
     </ul>
